@@ -1,0 +1,125 @@
+/* App.css */
+@import "tailwindcss";
+.app {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+.dot {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.8;
+  animation: float 8s infinite ease-in-out;
+  filter: blur(8px); /* Added blur effect */
+}
+
+.dot-1 {
+  width: 96px; /* Increased by 20% from 80px */
+  height: 96px;
+  background-color: #4285F4; /* Blue */
+  top: 20%;
+  left: 20%;
+  animation-delay: 0s;
+}
+
+.dot-2 {
+  width: 84px; /* Increased by 20% from 70px */
+  height: 84px;
+  background-color: #FBBC05; /* Yellow */
+  top: 25%;
+  right: 20%;
+  animation-delay: 1s;
+}
+
+.dot-3 {
+  width: 108px; /* Increased by 20% from 90px */
+  height: 108px;
+  background-color: #FF6D7F; /* Pink */
+  bottom: 30%;
+  left: 15%;
+  animation-delay: 2s;
+}
+
+.dot-4 {
+  width: 102px; /* Increased by 20% from 85px */
+  height: 102px;
+  background-color: #9B59B6; /* Purple */
+  bottom: 20%;
+  right: 25%;
+  animation-delay: 3s;
+}
+
+.dot-5 {
+  width: 90px; /* Increased by 20% from 75px */
+  height: 90px;
+  background-color: #2ECC71; /* Green */
+  top: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+  animation-delay: 4s;
+}
+
+.dot-6 {
+  width: 78px; /* Increased by 20% from 65px */
+  height: 78px;
+  background-color: #795548; /* Brown */
+  bottom: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+  animation-delay: 5s;
+}
+
+.dot-7 {
+  width: 114px; /* Increased by 20% from 95px */
+  height: 114px;
+  background-color: #03A9F4; /* Sky blue */
+  top: 50%;
+  right: 15%;
+  transform: translateY(-50%);
+  animation-delay: 6s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.8;
+  }
+  25% {
+    transform: translate(10px, -15px) scale(1.05);
+    opacity: 0.9;
+  }
+  50% {
+    transform: translate(-5px, 10px) scale(0.95);
+    opacity: 0.7;
+  }
+  75% {
+    transform: translate(-10px, -5px) scale(1.02);
+    opacity: 0.85;
+  }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .dot {
+    width: 60px !important; 
+    height: 60px !important;
+  }
+  
+  
+}
